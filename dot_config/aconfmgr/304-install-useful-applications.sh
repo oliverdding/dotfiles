@@ -26,7 +26,6 @@ AddPackage rime-ice-pinyin-git # Rime 配置：雾凇拼音 | 长期维护的简
 AddPackage telegram-desktop # Official Telegram Desktop client
 AddPackage sweeper # System Cleaner
 AddPackage syncthing # Open Source Continuous File Synchronization
-AddPackage syncthingtray # Tray application for Syncthing
 AddPackage syncthingtray-dolphin # Syncthing integration for Dolphin
 AddPackage syncthingtray-plasma # Syncthing integration for Plasma
 AddPackage xorg-xwininfo # Command-line utility to print information about windows on an X server
