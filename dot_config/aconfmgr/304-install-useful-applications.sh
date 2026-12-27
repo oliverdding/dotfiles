@@ -25,6 +25,10 @@ AddPackage pot-translation # 一个跨平台的划词翻译软件 | A cross-plat
 AddPackage rime-ice-pinyin-git # Rime 配置：雾凇拼音 | 长期维护的简体词库 - 拼音方案
 AddPackage telegram-desktop # Official Telegram Desktop client
 AddPackage sweeper # System Cleaner
+AddPackage syncthing # Open Source Continuous File Synchronization
+AddPackage syncthingtray # Tray application for Syncthing
+AddPackage syncthingtray-dolphin # Syncthing integration for Dolphin
+AddPackage syncthingtray-plasma # Syncthing integration for Plasma
 AddPackage xorg-xwininfo # Command-line utility to print information about windows on an X server
 AddPackage zotero # Zotero is a free, easy-to-use tool to help you collect, organize, cite, and share research
 
